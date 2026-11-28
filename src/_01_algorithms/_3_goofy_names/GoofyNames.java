@@ -8,10 +8,24 @@ import javax.swing.JOptionPane;
 
 public class GoofyNames {
 	public static void main(String[] args) {
-		String goofyName = "";
+		String sillyName = "";
+		String goofyName = JOptionPane.showInputDialog(null, "Please type your name! :)");
+		System.out.println(goofyName.toUpperCase() + " HELLO THERE");
+		
+		for (int i = 0; i < goofyName.length(); i++) {
+			Character goofyNameCharacter = goofyName.charAt(i);
+			if (i % 2 == 0) {
+				System.out.print(Character.toUpperCase(goofyNameCharacter));
+				
+			} else {
+				System.out.print(Character.toLowerCase(goofyNameCharacter));
+			}
+		}
+		
+		JOptionPane.showMessageDialog(null, "your silly name is " + sillyName);
 
 		// 1. Ask the user to enter their name
-
+		
 		// 2. Print upper case name to the console using .toUpperCase()
 		//    Run your program to see that this works.
 

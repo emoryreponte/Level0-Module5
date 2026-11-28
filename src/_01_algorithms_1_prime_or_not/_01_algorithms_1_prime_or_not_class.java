@@ -11,9 +11,9 @@ public class _01_algorithms_1_prime_or_not_class {
 		int Num = Integer.parseInt(numString);
 		Boolean isPrime = true;
 		
-		for (int i = 1; i <= Num; i++) {
+		for (int i = 1; i < Num; i++) {
 			System.out.println("hi there");
-			if (Num/i == 1 && i == Num) {
+			if (Num % i == 0 && i != Num && i != 1) {
 				isPrime = false;
 			}
 		}
