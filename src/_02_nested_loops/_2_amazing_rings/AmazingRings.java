@@ -37,24 +37,69 @@ import processing.core.PImage;
  *    These rings must also "bounce" off the sides of the window.
  */
 public class AmazingRings extends PApplet {
-    static final int WIDTH = 800;
+    static final int WIDTH = 900;
     static final int HEIGHT = 600;
 
     PImage waldo;
 
     @Override
     public void settings() {
-
+    	size(WIDTH, HEIGHT);
     }
 
     @Override
     public void setup() {
-
+    	noFill();
     }
 
+    int x1 = 600;
+    int x2 = 300;
+    int speed = 6;
     @Override
     public void draw() {
-
+    	background(255,255,255);
+    	for (int i = 0; i < 46; i++) {
+    	    ellipse(x1-i,300,500-(i*10),500-(i*10));
+    	    //x -= speed;
+    	}
+    	x1 -= speed;
+    	//speed = -speed;
+    	for (int i = 0; i < 46; i++) {
+    		ellipse(x2+i,300,500-(i*10),500-(i*10));
+    	    //x -= speed;
+    	}
+    	x2 += speed;
+    	
+// fail 2	
+    
+//    	background(255,255,255);
+//    	for (int i = 0; i < 46; i++) {
+//    	    ellipse(x1-i,300,500-(i*10),500-(i*10));
+//    	    //x -= speed;
+//    	}
+//    	x1 -= speed;
+//    	speed = -speed;
+//    	for (int i = 0; i < 46; i++) {
+//    		ellipse(x2+i,300,500-(i*10),500-(i*10));
+//    	    //x -= speed;
+//    	}
+//    	x2 += speed;
+    	
+// fail 1
+    	
+//    	int x = 550;
+//    	int speed1 = 6;
+//    	for (int i = 0; i < 46; i++) {
+//    	    ellipse(x,300,500-(i*10),500-(i*10));
+//    	    x -= speed1;
+//    	}
+//    	speed1 = -speed1;
+//    	for (int i = 0; i < 46; i++) {
+//    		ellipse(x,300,500-(i*10),500-(i*10));
+//    	    x -= speed1;
+//    	}
+    	
+    	
     }
 
     static public void main(String[] args) {

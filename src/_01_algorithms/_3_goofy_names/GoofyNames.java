@@ -16,9 +16,11 @@ public class GoofyNames {
 			Character goofyNameCharacter = goofyName.charAt(i);
 			if (i % 2 == 0) {
 				System.out.print(Character.toUpperCase(goofyNameCharacter));
+				sillyName += Character.toUpperCase(goofyNameCharacter);
 				
 			} else {
 				System.out.print(Character.toLowerCase(goofyNameCharacter));
+				sillyName += Character.toLowerCase(goofyNameCharacter);
 			}
 		}
 		
