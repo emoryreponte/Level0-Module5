@@ -52,52 +52,53 @@ public class AmazingRings extends PApplet {
     	noFill();
     }
 
+    int x = 550;
     int x1 = 600;
     int x2 = 300;
     int speed = 6;
     @Override
     public void draw() {
-    	background(255,255,255);
-    	for (int i = 0; i < 46; i++) {
-    	    ellipse(x1-i,300,500-(i*10),500-(i*10));
-    	    //x -= speed;
-    	}
-    	x1 -= speed;
-    	//speed = -speed;
-    	for (int i = 0; i < 46; i++) {
-    		ellipse(x2+i,300,500-(i*10),500-(i*10));
-    	    //x -= speed;
-    	}
-    	x2 += speed;
     	
-// fail 2	
-    
 //    	background(255,255,255);
 //    	for (int i = 0; i < 46; i++) {
 //    	    ellipse(x1-i,300,500-(i*10),500-(i*10));
 //    	    //x -= speed;
 //    	}
 //    	x1 -= speed;
-//    	speed = -speed;
+//    	//speed = -speed;
 //    	for (int i = 0; i < 46; i++) {
 //    		ellipse(x2+i,300,500-(i*10),500-(i*10));
 //    	    //x -= speed;
 //    	}
 //    	x2 += speed;
     	
+// fail 2	
+    
+//    	background(255,255,255);
+//    	for (int i = 0; i < 46; i++) {
+//    	    ellipse(x1-i,300,500-(i*10),500-(i*10));
+//    	    x -= speed;
+//    	}
+//    	x1 -= speed;
+//    	speed = -speed;
+//    	for (int i = 0; i < 46; i++) {
+//    		ellipse(x2+i,300,500-(i*10),500-(i*10));
+//    	    x -= speed;
+//    	}
+//    	x2 += speed;
+    	
 // fail 1
     	
-//    	int x = 550;
-//    	int speed1 = 6;
-//    	for (int i = 0; i < 46; i++) {
-//    	    ellipse(x,300,500-(i*10),500-(i*10));
-//    	    x -= speed1;
-//    	}
-//    	speed1 = -speed1;
-//    	for (int i = 0; i < 46; i++) {
-//    		ellipse(x,300,500-(i*10),500-(i*10));
-//    	    x -= speed1;
-//    	}
+    	int speed1 = 4; // speeds 4 and 6 are cool
+    	for (int i = 0; i < 46; i++) {
+    	    ellipse(x,300,500-(i*10),500-(i*10));
+    	    x -= speed1;
+    	}
+    	speed1 = -speed1;
+    	for (int i = 0; i < 46; i++) {
+    		ellipse(x,300,500-(i*10),500-(i*10));
+    	    x -= speed1;
+    	}
     	
     	
     }
